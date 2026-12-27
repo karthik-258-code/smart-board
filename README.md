@@ -4,6 +4,8 @@ A whiteboard for teaching that runs in the browser. Write on it, bring in a PDF,
 
 ![A binary search being stepped through on the board](docs/screenshot.jpg)
 
+**[Try it in your browser](https://karthik-258-code.github.io/smart-board/)**. The demo has everything except live rooms, which need the server below.
+
 ## Start it
 
 You need Node.js 22.18 or newer.
@@ -41,7 +43,7 @@ Press `?` in the app for all the keys.
 
 `npm start` serves both the app and the live rooms, so any host that runs Node will do. Set `PORT` if the host asks for one. Behind a proxy that changes the `Host` header, list the public address in `ALLOWED_ORIGINS`, for example `https://board.example.com`.
 
-On a static host such as GitHub Pages, the `dist` folder works without live rooms.
+On a static host such as GitHub Pages, the `dist` folder works without live rooms. The demo is published that way after every push to `main`.
 
 ## Work on it
 
