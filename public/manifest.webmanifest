@@ -1,0 +1,10 @@
+{
+  "name": "Smart Board",
+  "short_name": "Smart Board",
+  "description": "A classroom whiteboard with live rooms, step-by-step code and PDF markup.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#d9dfe4",
+  "theme_color": "#d9dfe4",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
